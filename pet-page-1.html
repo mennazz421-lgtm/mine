@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buddy the Dog</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- This is the icon library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="magazine-layout">
+        <header class="magazine-header">
+            <h1>Meet Buddy!</h1>
+            <nav class="pet-nav">
+                <a href="pet-page-2.html">Meet Whiskers the Cat &rarr;</a>
+            </nav>
+        </header>
+
+        <main class="magazine-content">
+            <div class="main-article">
+                <div class="pet-photo-section">
+                    
+                    <img 
+                        src="https://image.petmd.com/files/styles/978x550/public/2023-03/golden-retriever.jpg?w=1080&q=75" 
+                        alt="A happy golden retriever dog named Buddy" 
+                        class="pet-photo">
+                    
+                    <!-- UPDATED: This section is now for file uploading -->
+                    <div class="audio-controls">
+                        <!-- This label acts as the visible button -->
+                        <label for="audioUpload" class="voice-button">
+                            <i class="fas fa-upload"></i>
+                            <span>Upload Buddy's Bark!</span>
+                        </label>
+                        <!-- This is the actual file input, which we will hide -->
+                        <input type="file" id="audioUpload" accept="audio/*" class="hidden">
+                        
+                        <!-- The audio player is still hidden by default -->
+                        <audio id="audioPlayer" controls class="hidden"></audio>
+                    </div>
+                </div>
+
+                <div class="text-columns">
+                    <!-- ... text columns are the same ... -->
+                    <div class="column">
+                        <h2>All About Buddy</h2>
+                        <p>
+                            Buddy is a joyful golden retriever, known for his boundless energy and loving nature. He enjoys long walks in the park, playing fetch, and cuddling up on the couch for a nap. His favorite treat is a peanut butter biscuit, and he'll do almost anything for one! Buddy is also very intelligent and has learned many tricks, including 'sit,' 'stay,' and 'roll over.' He brings so much happiness to his family every single day.
+                        </p>
+                    </div>
+                    <div class="column">
+                        <h2>Important Pet Care</h2>
+                        <p class="caution-text">
+                            <strong>Caution:</strong> Always supervise pets around children and other animals. Ensure Buddy has constant access to fresh water and a balanced diet suitable for his breed and age. Regular vet check-ups, vaccinations, and parasite control are crucial for his long-term health. Never leave pets unattended in hot cars, even for a short period, as this can be fatal.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="magazine-footer">
+            <p>&copy; 2023 Pet Magazine. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js" data-page-id="1"></script>
+    <!-- We link the new JavaScript file at the end of the body -->
+    <script src="script.js"></script>
+</body>
+</html>
+
